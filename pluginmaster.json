@@ -36,7 +36,7 @@
     "DownloadLinkInstall": "https://github.com/AHAKuo/FFXIVBladUI/releases/download/v0.3.2/latest.zip",
     "DownloadLinkUpdate": "https://github.com/AHAKuo/FFXIVBladUI/releases/download/v0.3.2/latest.zip",
     "DownloadLinkTesting": "https://github.com/AHAKuo/FFXIVBladUI/releases/download/v0.3.2/latest.zip",
-    "DownloadCount": 18,
+    "DownloadCount": 19,
     "LastUpdate": 1790547392,
     "IsHide": false,
     "IsTestingExclusive": false
@@ -73,7 +73,7 @@
     "DownloadLinkInstall": "https://github.com/AHAKuo/FFXIVICantBeHere/releases/download/v0.1.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/AHAKuo/FFXIVICantBeHere/releases/download/v0.1.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/AHAKuo/FFXIVICantBeHere/releases/download/v0.1.0/latest.zip",
-    "DownloadCount": 4,
+    "DownloadCount": 5,
     "LastUpdate": 1792794971,
     "IsHide": false,
     "IsTestingExclusive": false
@@ -111,7 +111,7 @@
     "DownloadLinkInstall": "https://github.com/AHAKuo/FFXIVLamina/releases/download/v0.11.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/AHAKuo/FFXIVLamina/releases/download/v0.11.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/AHAKuo/FFXIVLamina/releases/download/v0.11.0/latest.zip",
-    "DownloadCount": 18,
+    "DownloadCount": 19,
     "LastUpdate": 1792273513,
     "IsHide": false,
     "IsTestingExclusive": false
@@ -150,7 +150,7 @@
     "DownloadLinkInstall": "https://github.com/AHAKuo/FFXIVPoliteEorzea/releases/download/v0.1.2/latest.zip",
     "DownloadLinkUpdate": "https://github.com/AHAKuo/FFXIVPoliteEorzea/releases/download/v0.1.2/latest.zip",
     "DownloadLinkTesting": "https://github.com/AHAKuo/FFXIVPoliteEorzea/releases/download/v0.1.2/latest.zip",
-    "DownloadCount": 17,
+    "DownloadCount": 18,
     "LastUpdate": 1790547384,
     "IsHide": false,
     "IsTestingExclusive": false
@@ -183,7 +183,7 @@
     "DownloadLinkInstall": "https://github.com/AHAKuo/FFXIVVitrine/releases/download/v0.6.1/latest.zip",
     "DownloadLinkUpdate": "https://github.com/AHAKuo/FFXIVVitrine/releases/download/v0.6.1/latest.zip",
     "DownloadLinkTesting": "https://github.com/AHAKuo/FFXIVVitrine/releases/download/v0.6.1/latest.zip",
-    "DownloadCount": 19,
+    "DownloadCount": 20,
     "LastUpdate": 1792214801,
     "IsHide": false,
     "IsTestingExclusive": false
@@ -221,7 +221,7 @@
     "DownloadLinkInstall": "https://github.com/AHAKuo/FFXIVXMapper/releases/download/v0.2.1/latest.zip",
     "DownloadLinkUpdate": "https://github.com/AHAKuo/FFXIVXMapper/releases/download/v0.2.1/latest.zip",
     "DownloadLinkTesting": "https://github.com/AHAKuo/FFXIVXMapper/releases/download/v0.2.1/latest.zip",
-    "DownloadCount": 7,
+    "DownloadCount": 8,
     "LastUpdate": 1791299540,
     "IsHide": false,
     "IsTestingExclusive": false
